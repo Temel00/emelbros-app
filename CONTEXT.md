@@ -121,3 +121,25 @@ _Avoid_: grind level, setting, step
 **Home**:
 The grinder's zero reference position, found by driving to its limit switch. Home is a machine command and a position, never a stored Grind Size.
 _Avoid_: reset, zero
+
+### Sewing
+
+**Pattern**:
+One sewing design ("Tote bag"), made of Pattern Pieces and the Seams joining them, with its own unit of measure (inches or centimetres). Shared Family data any member can open and edit.
+_Avoid_: project, design, drawing
+
+**Pattern Piece**:
+One flat shape cut from fabric ("Front panel"), drawn to exact dimensions as its finished stitch-line outline. Its cutting outline is that outline grown by its Seam Allowance.
+_Avoid_: shape, part, panel
+
+**Seam**:
+A pairing of two edges, on the same or different Pattern Pieces, that are sewn together. The two edges are expected to be the same length.
+_Avoid_: join, connection, link
+
+**Seam Allowance**:
+The margin added outside a Pattern Piece's stitch line to give the cutting line; the fabric between the two lines is what the stitches hold.
+_Avoid_: margin, offset, bleed
+
+**Layer**:
+A named group of Pattern Pieces that together make one fabric shell of the finished item ("Outer", "Lining"). Every Pattern Piece belongs to exactly one Layer, and Seams can join Pieces in different Layers.
+_Avoid_: group, shell, level (and don't use it for editor drawing layers)
